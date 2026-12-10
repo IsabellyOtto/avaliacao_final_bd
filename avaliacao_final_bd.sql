@@ -1,18 +1,8 @@
-CREATE TABLE doador(
-
- id_doaodr SERIAL PRIMARY KEY,
-
- id_item              int not null,
- nome                     varchar(50) not null,
- tipo                     varchar(150) not null,
- quantidade                text not null,
- email                             varchar(100) not null,
- data_nascimento                   date not null,
- eh_maior_idade                    boolean not null,                
- participa_programa_mensal_doacao     boolean,
- data_da_doacao                    timestamp
+CREATE TABLE doadores (
+    id_doadores SERIAL PRIMARY KEY,
+    nome         VARCHAR(100) NOT NULL,
+    telefone     VARCHAR(20)  NOT NULL,
+    email        VARCHAR(100) NOT NULL,
+    endereco     TEXT
 );
-
-SELECT * FROM doador;
-
-INSERT INTO doador (id_item, nome, tipo, quantidade, email, data_nascimento, eh_maior_idade, participa_programa_mensal_doacao,data_da_doacao ) VALUES ('', '', '', '', '', '', '', '', '', '', '');
+INSERT INTO doadores (nome, telefone, email, endereco)  VALUES ('Maria Silva', '45999999999', 'maria@email.com', 'Rua A'), ('João Santos', '45988888888', 'joao@email.com', 'Rua B');
