@@ -1,11 +1,10 @@
--- 5. Tabela de Famílias
-CREATE TABLE familias (
-    id_familias SERIAL PRIMARY KEY,
-    responsavel VARCHAR(100) NOT NULL,
-    telefone VARCHAR(20),
-    endereco TEXT NOT NULL,
-    quantidade_membros INT
+-- 6. Tabela de Distribuições
+CREATE TABLE distribuicoes (
+    id_distribuicoes SERIAL PRIMARY KEY,
+    id_familia  INT NOT NULL,
+    id_item INT NOT NULL,
+    quantidade INT NOT NULL,
+    data_distribuicao DATE
 );
- INSERT INTO familias (responsavel, telefone, endereco, quantidade_membros)
-VALUES ('Maria Silva Santos', '(41) 99876-5432', 'Rua das Flores, 123 - Centro', 4), ('João Pereira Oliveira', '(41) 98765-4321', 'Av. Brasil, 450, Apt 2 - Jardim América', 3);
-  
+  INSERT INTO distribuicoes (id_familia, id_item, quantidade, data_distribuicao) 
+ VALUES (1, 1, 2, '2026-12-01'), (1, 3, 1, '2026-12-01'), (2, 1, 1, '2026-12-05'), (3, 2, 3, '2026-12-10'), (4, 1, 1, '2026-12-11');
