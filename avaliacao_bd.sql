@@ -1,12 +1,12 @@
--- 2. Tabela de Itens
-CREATE TABLE itens (
-    id_itens SERIAL PRIMARY KEY,
-    nome VARCHAR(100) NOT NULL,
-    categoria VARCHAR(50) NOT NULL,
-    descricao TEXT
+-- 3. Tabela de Doações
+CREATE TABLE doacoes (
+    id_doacoes SERIAL PRIMARY KEY,
+    id_doadores INT,
+    data_doacao DATE,
+    observacao TEXT
 );
-  INSERT INTO itens (nome, categoria, descricao)
-    VALUES
-    ('Arroz', 'Alimento', 'Pacote de arroz 5kg'),
-    ('Feijão', 'Alimento', 'Pacote de feijão 1kg'),
-    ('Camisa', 'Roupa', 'Camisa tamanho M');
+SELECT * FROM doacoes;
+VALUES
+(1, '2026-12-10', 'Doação de alimentos'),
+(2, '2026-12-10', 'Doação de roupas'),
+(3, '2026-12-10', 'Doação de produtos de higiene');
